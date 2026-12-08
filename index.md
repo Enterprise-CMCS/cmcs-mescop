@@ -35,9 +35,9 @@ For questions about joining this CoP, please contact [StateFeedback@cms.hhs.gov]
      <tr>
   </tr>
      <tr>
-    <td>February 2027 | 2:00 PM - 3:00 PM EDT | Online event</td>
+    <td>February 17, 2027 | 2:00 PM - 3:00 PM EDT | Online event</td>
     <td>
-      TBD<br>
+      Contract Management<br>
     </td>
     <td>
     <a href="">TBD</a><br>
